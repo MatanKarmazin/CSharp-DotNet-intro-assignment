@@ -1,0 +1,6 @@
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\StaticPyramidGenerator\bin\Debug\Ex01_02.exe
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\StaticPyramidGenerator\bin\Debug\Ex01_02.pdb
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\StaticPyramidGenerator\obj\Debug\StaticPyramidGenerator.csproj.AssemblyReference.cache
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\StaticPyramidGenerator\obj\Debug\StaticPyramidGenerator.csproj.CoreCompileInputs.cache
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\StaticPyramidGenerator\obj\Debug\Ex01_02.exe
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\StaticPyramidGenerator\obj\Debug\Ex01_02.pdb

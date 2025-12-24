@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BinaryDataAnalyzer/BinaryDataAnalyzer.csproj" Id="aa6baffc-74a9-437f-b962-a108d2055ceb" />
+  <Project Path="StaticTreeGenerator/StaticTreeGenerator.csproj" Id="7a78454e-2e49-4a11-842d-d5c80ab25094" />
+  <Project Path="DynamicTreeGenerator/DynamicTreeGenerator.csproj" Id="86d2dcc0-5524-4b61-b2c0-bea1c460dc95" />
+  <Project Path="StringLogicLibrary/StringLogicLibrary.csproj" Id="746cb512-a84c-446b-874c-d4c2525d0957" />
+  <Project Path="NumericPropertyCalculator/NumericPropertyCalculator.csproj" Id="f11b3865-d3fb-43bb-96ea-1aee79d2f43f" />
+</Solution>

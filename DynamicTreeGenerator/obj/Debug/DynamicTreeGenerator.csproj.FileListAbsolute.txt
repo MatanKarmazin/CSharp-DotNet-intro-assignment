@@ -1,0 +1,9 @@
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\bin\Debug\Ex01_03.exe
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\bin\Debug\Ex01_03.pdb
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\bin\Debug\Ex01_02.exe
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\bin\Debug\Ex01_02.pdb
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\obj\Debug\DynamicTreeGenerator.csproj.AssemblyReference.cache
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\obj\Debug\DynamicTreeGenerator.csproj.CoreCompileInputs.cache
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\obj\Debug\DynamicT.F9298216.Up2Date
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\obj\Debug\Ex01_03.exe
+C:\Users\Matan\Desktop\HiT\C# .NET\עבודות\Ex01\A26 Ex01 MatanKarMazin 207420415 LiorZvieli 211575873\DynamicTreeGenerator\obj\Debug\Ex01_03.pdb
